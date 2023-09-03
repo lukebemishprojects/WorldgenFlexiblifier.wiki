@@ -1,4 +1,4 @@
-WorldgenFlexiblifier reimplements the vanilla ore veins (used for large copper and iron veins in vanilla) in a flexible fashion, as a feature type. To use, you'll need a new configured feature of the `worldgenflexiblifier:ore_vein` feature type. This feature takes a config with the following fields:
+WorldgenFlexiblifier reimplements the vanilla ore vein generation (used for large copper and iron veins in vanilla) in a flexible fashion, as a feature type. To use, you'll need a new configured feature of the `worldgenflexiblifier:ore_vein` feature type. This feature takes a config with the following fields:
 
 * `vein_toggle`: a density function that determines where the ore vein occurs. Compare to the `vein_toggle` field in vanilla noise settings for ore veins; different veins should use different noise sources for this function, as otherwise they will occur in the same locations.
 * `vein_gap` and `vein_ridged`: density functions that control the vein shape. Compare to the `vein_gap` and `vein_ridged` fields in vanilla noise settings for ore veins.
